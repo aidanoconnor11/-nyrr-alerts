@@ -1,12 +1,5 @@
 {
   "openings": {
-    "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=b7545011fd6c547dc382": {
-      "event_name": "NYRR Midnight Run - Volunteers",
-      "event_url": "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers",
-      "register_url": "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=b7545011fd6c547dc382",
-      "role_name": "Volunteer Leaders and Leaders in Training (NO +1)",
-      "status": "AVL"
-    },
     "https://register.nyrr.org/?event=562e671765ec18461e77&option=578a9cf19ee1feb8fcc4": {
       "event_name": "NYRR Manhattan 10K - Volunteers",
       "event_url": "https://www.nyrr.org/races-and-events/2027/nyrr-manhattan-10k-volunteers",
@@ -40,6 +33,69 @@
       "event_url": "https://www.nyrr.org/races-and-events/2027/nyrr-gridiron-4m-presented-by-the-flag-art-foundation-volunteers",
       "register_url": "https://register.nyrr.org/?event=d4235e5ded719c2e621d&option=6ad065894fc9cc5335a6",
       "role_name": "Volunteer Leaders and Leaders in Training (NO +1)",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=14d2fb8e1206c27ec041": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=14d2fb8e1206c27ec041",
+      "role_name": "Additional Professions",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=618d677f965128dd6730": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=618d677f965128dd6730",
+      "role_name": "Nursing Professional - Registered Nurse, Nurse Practitioner & Licensed Practical Nurse",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=731dec08502af2f6dca4": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=731dec08502af2f6dca4",
+      "role_name": "Licensed Massage Therapist, Physical Therapist, Occupational Therapist",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=7968b5670ceb89324cae": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=7968b5670ceb89324cae",
+      "role_name": "Physicians - Attending/Fellow",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=9d0a43466f1e26aa7f40": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=9d0a43466f1e26aa7f40",
+      "role_name": "Pharmacists",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=a27691a6811fea34fa62": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=a27691a6811fea34fa62",
+      "role_name": "Student - Medical Volunteer",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=a593f3185c00eeb0b9d9": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=a593f3185c00eeb0b9d9",
+      "role_name": "Resident Physicians",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=f3f6d5b35d420710ce9b": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=f3f6d5b35d420710ce9b",
+      "role_name": "Physician Assistants",
+      "status": "AVL"
+    },
+    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=f851af0f3dde7803a4ac": {
+      "event_name": "United Airlines NYC Half - Medical Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
+      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=f851af0f3dde7803a4ac",
+      "role_name": "EMT & EMT-P (Paramedic)",
       "status": "AVL"
     },
     "https://register.nyrr.org/?event=e91a00cb72452bdfa58b&option=1a1a960d6784271d40a8": {
