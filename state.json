@@ -35,13 +35,6 @@
       "role_name": "Volunteer Leaders and Leaders in Training (NO +1)",
       "status": "AVL"
     },
-    "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=14d2fb8e1206c27ec041": {
-      "event_name": "United Airlines NYC Half - Medical Volunteers",
-      "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
-      "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=14d2fb8e1206c27ec041",
-      "role_name": "Additional Professions",
-      "status": "AVL"
-    },
     "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=618d677f965128dd6730": {
       "event_name": "United Airlines NYC Half - Medical Volunteers",
       "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
@@ -68,7 +61,7 @@
       "event_url": "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers",
       "register_url": "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=9d0a43466f1e26aa7f40",
       "role_name": "Pharmacists",
-      "status": "AVL"
+      "status": "MED"
     },
     "https://register.nyrr.org/?event=e8b4672583a876850ee5&option=a27691a6811fea34fa62": {
       "event_name": "United Airlines NYC Half - Medical Volunteers",
