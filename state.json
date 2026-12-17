@@ -1,10 +1,10 @@
 {
   "openings": {
-    "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=612ac986849821cc164b": {
+    "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=d852cba1e1f380f9e58e": {
       "event_name": "NYRR Midnight Run - Volunteers",
       "event_url": "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers",
-      "register_url": "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=612ac986849821cc164b",
-      "role_name": "Post-Race Amenities",
+      "register_url": "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=d852cba1e1f380f9e58e",
+      "role_name": "Fluid Station North",
       "status": "MED"
     },
     "https://register.nyrr.org/?event=562e671765ec18461e77&option=578a9cf19ee1feb8fcc4": {
@@ -208,13 +208,6 @@
       "event_url": "https://www.nyrr.org/races-and-events/2026/open-run-volunteers",
       "register_url": "https://register.nyrr.org/?event=e91a00cb72452bdfa58b&option=f0ba4072c43b912d94b4",
       "role_name": "Flushing Meadows Corona Park",
-      "status": "AVL"
-    },
-    "https://register.nyrr.org/?event=fd2abdf0a6651561a347&option=d194e26887e13859be5d": {
-      "event_name": "NYRR Joe Kleinerman 10K - Volunteers",
-      "event_url": "https://www.nyrr.org/races-and-events/2027/nyrr-joe-kleinerman-10k-volunteers",
-      "register_url": "https://register.nyrr.org/?event=fd2abdf0a6651561a347&option=d194e26887e13859be5d",
-      "role_name": "Volunteer Leaders and Leaders in Training (NO +1)",
       "status": "AVL"
     }
   }
