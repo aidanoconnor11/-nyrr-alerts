@@ -1,5 +1,12 @@
 {
   "openings": {
+    "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=9781e4bb639bf3e2875f": {
+      "event_name": "NYRR Midnight Run - Volunteers",
+      "event_url": "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers",
+      "register_url": "https://register.nyrr.org/?event=1a3d8cfe041851d12a62&option=9781e4bb639bf3e2875f",
+      "role_name": "NYRR Ambassador",
+      "status": "MED"
+    },
     "https://register.nyrr.org/?event=562e671765ec18461e77&option=578a9cf19ee1feb8fcc4": {
       "event_name": "NYRR Manhattan 10K - Volunteers",
       "event_url": "https://www.nyrr.org/races-and-events/2027/nyrr-manhattan-10k-volunteers",
